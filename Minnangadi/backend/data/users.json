@@ -1,0 +1,42 @@
+[
+    {
+        "name": "Admin",
+        "email": "admin@minnangadi.com",
+        "password": "admin123"
+    },
+    {
+        "name": "irfhan",
+        "email": "abdulirfhan9478@mountzion.ac.in",
+        "password": "12345678"
+    },
+    {
+        "name": "test",
+        "email": "test@gmail.com",
+        "password": "12345"
+    },
+    {
+        "name": "test1",
+        "email": "test1@gmail.com",
+        "password": "12345678"
+    },
+    {
+        "name": "TEST2",
+        "email": "TEST2@GMAIL.COM",
+        "password": "123456"
+    },
+    {
+        "name": "test3",
+        "email": "tes@gmail.com",
+        "password": "12345678"
+    },
+    {
+        "name": "test5",
+        "email": "test5@gmail.com",
+        "password": "12345678"
+    },
+    {
+        "name": "test10",
+        "email": "test10@gmail.com",
+        "password": "12345678"
+    }
+]

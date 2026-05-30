@@ -1,0 +1,514 @@
+[
+    {
+        "id": 1,
+        "name": "iPhone 15 Pro",
+        "price": 129900,
+        "image": "https://images.unsplash.com/photo-1696446701796-da61225697cc?q=80&w=800",
+        "category": "Electronics",
+        "rating": 4.9
+    },
+    {
+        "id": 2,
+        "name": "Samsung Galaxy S24 Ultra",
+        "price": 119900,
+        "image": "https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?q=80&w=800",
+        "category": "Electronics",
+        "rating": 4.8
+    },
+    {
+        "id": 3,
+        "name": "MacBook Pro M3",
+        "price": 169900,
+        "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?q=80&w=800",
+        "category": "Electronics",
+        "rating": 4.9
+    },
+    {
+        "id": 4,
+        "name": "Sony WH-1000XM5",
+        "price": 29990,
+        "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=800",
+        "category": "Electronics",
+        "rating": 4.7
+    },
+    {
+        "id": 5,
+        "name": "iPad Pro M2",
+        "price": 79900,
+        "image": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?q=80&w=800",
+        "category": "Electronics",
+        "rating": 4.8
+    },
+    {
+        "id": 6,
+        "name": "Dell XPS 15",
+        "price": 145000,
+        "image": "https://images.unsplash.com/photo-1593642632823-8f785ba67e45?q=80&w=800",
+        "category": "Electronics",
+        "rating": 4.6
+    },
+    {
+        "id": 7,
+        "name": "Canon EOS R5",
+        "price": 320000,
+        "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?q=80&w=800",
+        "category": "Electronics",
+        "rating": 4.9
+    },
+    {
+        "id": 9,
+        "name": "Asus ROG Zephyrus",
+        "price": 180000,
+        "image": "https://images.unsplash.com/photo-1603302576837-37561b2e2302?q=80&w=800",
+        "category": "Electronics",
+        "rating": 4.8
+    },
+    {
+        "id": 11,
+        "name": "Bose SoundLink",
+        "price": 18000,
+        "image": "https://images.unsplash.com/photo-1608156639585-b3a032ef9689?q=80&w=800",
+        "category": "Electronics",
+        "rating": 4.5
+    },
+    {
+        "id": 12,
+        "name": "Kindle Paperwhite",
+        "price": 13999,
+        "image": "https://images.unsplash.com/photo-1592496001020-d31bd830651f?q=80&w=800",
+        "category": "Electronics",
+        "rating": 4.7
+    },
+    {
+        "id": 13,
+        "name": "Logitech MX Master 3",
+        "price": 9495,
+        "image": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?q=80&w=800",
+        "category": "Electronics",
+        "rating": 4.9
+    },
+    {
+        "id": 16,
+        "name": "LG C3 OLED TV",
+        "price": 150000,
+        "image": "https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?q=80&w=800",
+        "category": "Electronics",
+        "rating": 4.9
+    },
+    {
+        "id": 17,
+        "name": "Nvidia RTX 4090",
+        "price": 185000,
+        "image": "https://images.unsplash.com/photo-1591488320449-011701bb6704?q=80&w=800",
+        "category": "Electronics",
+        "rating": 4.9
+    },
+    {
+        "id": 18,
+        "name": "Mechanical Keyboard K2",
+        "price": 8500,
+        "image": "https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?q=80&w=800",
+        "category": "Electronics",
+        "rating": 4.7
+    },
+    {
+        "id": 20,
+        "name": "Razer DeathAdder",
+        "price": 5000,
+        "image": "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?q=80&w=800",
+        "category": "Electronics",
+        "rating": 4.6
+    },
+    {
+        "id": 21,
+        "name": "Atomic Habits",
+        "price": 450,
+        "image": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?q=80&w=800",
+        "category": "Books",
+        "rating": 4.9
+    },
+    {
+        "id": 23,
+        "name": "Psychology of Money",
+        "price": 399,
+        "image": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?q=80&w=800",
+        "category": "Books",
+        "rating": 4.9
+    },
+    {
+        "id": 24,
+        "name": "Ikigai",
+        "price": 420,
+        "image": "https://images.unsplash.com/photo-1531988042231-d39a9cc12a9a?q=80&w=800",
+        "category": "Books",
+        "rating": 4.7
+    },
+    {
+        "id": 25,
+        "name": "Clean Code",
+        "price": 2500,
+        "image": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=800",
+        "category": "Books",
+        "rating": 4.9
+    },
+    {
+        "id": 26,
+        "name": "Deep Work",
+        "price": 550,
+        "image": "https://images.unsplash.com/photo-1512820790803-83ca734da794?q=80&w=800",
+        "category": "Books",
+        "rating": 4.8
+    },
+    {
+        "id": 28,
+        "name": "Thinking, Fast and Slow",
+        "price": 750,
+        "image": "https://images.unsplash.com/photo-1491841573634-28140fc7ced7?q=80&w=800",
+        "category": "Books",
+        "rating": 4.9
+    },
+    {
+        "id": 29,
+        "name": "The 5 AM Club",
+        "price": 480,
+        "image": "https://images.unsplash.com/photo-1519682337058-a94d519337bc?q=80&w=800",
+        "category": "Books",
+        "rating": 4.6
+    },
+    {
+        "id": 30,
+        "name": "Man's Search for Meaning",
+        "price": 320,
+        "image": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?q=80&w=800",
+        "category": "Books",
+        "rating": 4.9
+    },
+    {
+        "id": 31,
+        "name": "Sapiens",
+        "price": 850,
+        "image": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?q=80&w=800",
+        "category": "Books",
+        "rating": 4.9
+    },
+    {
+        "id": 32,
+        "name": "Can't Hurt Me",
+        "price": 950,
+        "image": "https://images.unsplash.com/photo-1512820790803-83ca734da794?q=80&w=800",
+        "category": "Books",
+        "rating": 4.8
+    },
+    {
+        "id": 33,
+        "name": "Life's Amazing Secrets",
+        "price": 380,
+        "image": "https://images.unsplash.com/photo-1531988042231-d39a9cc12a9a?q=80&w=800",
+        "category": "Books",
+        "rating": 4.7
+    },
+    {
+        "id": 34,
+        "name": "The Power of Habit",
+        "price": 520,
+        "image": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?q=80&w=800",
+        "category": "Books",
+        "rating": 4.8
+    },
+    {
+        "id": 36,
+        "name": "Effective Java",
+        "price": 4500,
+        "image": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=800",
+        "category": "Books",
+        "rating": 4.9
+    },
+    {
+        "id": 37,
+        "name": "Learn Python 3",
+        "price": 1200,
+        "image": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=800",
+        "category": "Books",
+        "rating": 4.8
+    },
+    {
+        "id": 38,
+        "name": "Refactoring",
+        "price": 3800,
+        "image": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=800",
+        "category": "Books",
+        "rating": 4.9
+    },
+    {
+        "id": 39,
+        "name": "Algorithms",
+        "price": 5200,
+        "image": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=800",
+        "category": "Books",
+        "rating": 4.9
+    },
+    {
+        "id": 40,
+        "name": "Design Patterns",
+        "price": 4200,
+        "image": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=800",
+        "category": "Books",
+        "rating": 4.9
+    },
+    {
+        "id": 41,
+        "name": "Linen Summer Shirt",
+        "price": 1500,
+        "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?q=80&w=800",
+        "category": "Fashion",
+        "rating": 4.4
+    },
+    {
+        "id": 42,
+        "name": "Slim Fit Denim",
+        "price": 2500,
+        "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?q=80&w=800",
+        "category": "Fashion",
+        "rating": 4.5
+    },
+    {
+        "id": 43,
+        "name": "Classic Trench Coat",
+        "price": 8500,
+        "image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?q=80&w=800",
+        "category": "Fashion",
+        "rating": 4.7
+    },
+    {
+        "id": 44,
+        "name": "White Sneakers",
+        "price": 3500,
+        "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?q=80&w=800",
+        "category": "Fashion",
+        "rating": 4.6
+    },
+    {
+        "id": 46,
+        "name": "Oversized Hoodie",
+        "price": 2200,
+        "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?q=80&w=800",
+        "category": "Fashion",
+        "rating": 4.5
+    },
+    {
+        "id": 48,
+        "name": "Tailored Blazer",
+        "price": 7500,
+        "image": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=800",
+        "category": "Fashion",
+        "rating": 4.6
+    },
+    {
+        "id": 49,
+        "name": "Floral Maxi Dress",
+        "price": 3800,
+        "image": "https://images.unsplash.com/photo-1496747611176-843222e1e57c?q=80&w=800",
+        "category": "Fashion",
+        "rating": 4.4
+    },
+    {
+        "id": 50,
+        "name": "Wool Scarf",
+        "price": 1200,
+        "image": "https://images.unsplash.com/photo-1520903920243-00d872a2d1c9?q=80&w=800",
+        "category": "Fashion",
+        "rating": 4.3
+    },
+    {
+        "id": 51,
+        "name": "Denim Jacket",
+        "price": 4500,
+        "image": "https://images.unsplash.com/photo-1523205771623-e0faa4d2813d?q=80&w=800",
+        "category": "Fashion",
+        "rating": 4.7
+    },
+    {
+        "id": 52,
+        "name": "Tracksuit Set",
+        "price": 3200,
+        "image": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=800",
+        "category": "Fashion",
+        "rating": 4.5
+    },
+    {
+        "id": 53,
+        "name": "Cotton Polo Shirt",
+        "price": 1800,
+        "image": "https://images.unsplash.com/photo-1581655353564-df123a1eb820?q=80&w=800",
+        "category": "Fashion",
+        "rating": 4.6
+    },
+    {
+        "id": 54,
+        "name": "Active Shorts",
+        "price": 999,
+        "image": "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?q=80&w=800",
+        "category": "Fashion",
+        "rating": 4.3
+    },
+    {
+        "id": 55,
+        "name": "Leather Sandals",
+        "price": 2800,
+        "image": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?q=80&w=800",
+        "category": "Fashion",
+        "rating": 4.5
+    },
+    {
+        "id": 56,
+        "name": "V-Neck Sweater",
+        "price": 2400,
+        "image": "https://images.unsplash.com/photo-1556906781-9a412961c28c?q=80&w=800",
+        "category": "Fashion",
+        "rating": 4.6
+    },
+    {
+        "id": 57,
+        "name": "Chino Trousers",
+        "price": 2200,
+        "image": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?q=80&w=800",
+        "category": "Fashion",
+        "rating": 4.4
+    },
+    {
+        "id": 58,
+        "name": "Silk Blouse",
+        "price": 4200,
+        "image": "https://images.unsplash.com/photo-1485462537746-965f33f7f6a7?q=80&w=800",
+        "category": "Fashion",
+        "rating": 4.7
+    },
+    {
+        "id": 59,
+        "name": "Rain Jacket",
+        "price": 5500,
+        "image": "https://images.unsplash.com/photo-1544022613-e87ca75a784a?q=80&w=800",
+        "category": "Fashion",
+        "rating": 4.5
+    },
+    {
+        "id": 60,
+        "name": "Turtleneck Top",
+        "price": 1600,
+        "image": "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?q=80&w=800",
+        "category": "Fashion",
+        "rating": 4.4
+    },
+    {
+        "id": 61,
+        "name": "Leather Travel Bag",
+        "price": 12500,
+        "image": "https://images.unsplash.com/photo-1547949003-9792a18a2601?q=80&w=800",
+        "category": "Accessories",
+        "rating": 4.8
+    },
+    {
+        "id": 62,
+        "name": "Wayfarer Sunglasses",
+        "price": 8500,
+        "image": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?q=80&w=800",
+        "category": "Accessories",
+        "rating": 4.7
+    },
+    {
+        "id": 63,
+        "name": "Minimalist Wallet",
+        "price": 1500,
+        "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?q=80&w=800",
+        "category": "Accessories",
+        "rating": 4.6
+    },
+    {
+        "id": 64,
+        "name": "Canvas Backpack",
+        "price": 3200,
+        "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?q=80&w=800",
+        "category": "Accessories",
+        "rating": 4.5
+    },
+    {
+        "id": 65,
+        "name": "Silver Bracelet",
+        "price": 4500,
+        "image": "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?q=80&w=800",
+        "category": "Accessories",
+        "rating": 4.7
+    },
+    {
+        "id": 66,
+        "name": "Wide Brim Hat",
+        "price": 1800,
+        "image": "https://images.unsplash.com/photo-1514327605112-b887c0e61c0a?q=80&w=800",
+        "category": "Accessories",
+        "rating": 4.4
+    },
+    {
+        "id": 70,
+        "name": "Desk Mat",
+        "price": 1500,
+        "image": "https://images.unsplash.com/photo-1616627547584-bf28cee262db?q=80&w=800",
+        "category": "Accessories",
+        "rating": 4.6
+    },
+    {
+        "id": 71,
+        "name": "Laptop Sleeve",
+        "price": 2200,
+        "image": "https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?q=80&w=800",
+        "category": "Accessories",
+        "rating": 4.7
+    },
+    {
+        "id": 73,
+        "name": "Yoga Mat",
+        "price": 2500,
+        "image": "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?q=80&w=800",
+        "category": "Accessories",
+        "rating": 4.6
+    },
+    {
+        "id": 74,
+        "name": "Dumbbell Set",
+        "price": 4500,
+        "image": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=800",
+        "category": "Accessories",
+        "rating": 4.8
+    },
+    {
+        "id": 77,
+        "name": "Pen Set",
+        "price": 1200,
+        "image": "https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?q=80&w=800",
+        "category": "Accessories",
+        "rating": 4.4
+    },
+    {
+        "id": 78,
+        "name": "Wall Clock",
+        "price": 2800,
+        "image": "https://images.unsplash.com/photo-1563861826100-9cb868fdbe1c?q=80&w=800",
+        "category": "Accessories",
+        "rating": 4.7
+    },
+    {
+        "id": 79,
+        "name": "Aromatherapy Diffuser",
+        "price": 3500,
+        "image": "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?q=80&w=800",
+        "category": "Accessories",
+        "rating": 4.6
+    },
+    {
+        "id": 80,
+        "name": "Scented Candle",
+        "price": 999,
+        "image": "https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?q=80&w=800",
+        "category": "Accessories",
+        "rating": 4.5
+    }
+]

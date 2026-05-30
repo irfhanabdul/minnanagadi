@@ -1,0 +1,288 @@
+<!-- frontend/index.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>மின்னங்காடி | E-Commerce Web App</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./css/style.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+        }
+    </script>
+
+</head>
+
+<body class="bg-gray-100 dark:bg-gray-950 dark:text-gray-100 transition-colors duration-300">
+
+    <!-- Navbar -->
+    <nav class="bg-white dark:bg-gray-900 shadow-md sticky top-0 z-50 border-b dark:border-gray-800">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex justify-between items-center h-16">
+
+                <!-- Logo -->
+                <a href="./index.html" class="text-2xl font-bold text-blue-600 dark:text-blue-500">🛒 மின்னங்காடி</a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex gap-5 items-center">
+                    <a href="./index.html" class="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 font-medium">Home</a>
+                    <a href="./products.html" class="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 font-medium">Products</a>
+                    <a href="./wishlist.html" class="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 font-medium">Wishlist</a>
+                    <a href="./orders.html" class="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 font-medium">Orders</a>
+
+                    <!-- Cart with Badge -->
+                    <a href="./cart.html" class="relative text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 font-medium">
+                        Cart
+                        <span class="cart-badge absolute -top-2 -right-3 bg-red-500 text-white text-xs w-5 h-5 rounded-full hidden items-center justify-center font-bold"></span>
+                    </a>
+
+                    <button id="theme-toggle" class="text-2xl">🌙</button>
+
+                    <!-- Login Link (shown when logged out) -->
+                    <a id="nav-login-link" href="./login.html" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700">Login</a>
+
+                    <!-- User Display (shown when logged in) -->
+                    <div id="nav-user-display" class="hidden items-center gap-3">
+                        <span class="text-gray-700 dark:text-gray-300 font-medium text-sm">👤 <span id="nav-user-name"></span></span>
+                        <button id="nav-logout-btn" class="bg-red-500 text-white px-3 py-1.5 rounded-lg text-sm hover:bg-red-600 transition">Logout</button>
+                    </div>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="menu-btn" class="md:hidden text-3xl">☰</button>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden flex-col gap-4 py-4 md:hidden">
+                <a href="./index.html" class="hover:text-blue-600 font-medium dark:text-gray-200 dark:hover:text-blue-400">Home</a>
+                <a href="./products.html" class="hover:text-blue-600 font-medium dark:text-gray-200 dark:hover:text-blue-400">Products</a>
+                <a href="./wishlist.html" class="hover:text-blue-600 font-medium dark:text-gray-200 dark:hover:text-blue-400">Wishlist</a>
+                <a href="./orders.html" class="hover:text-blue-600 font-medium dark:text-gray-200 dark:hover:text-blue-400">Orders</a>
+                <a href="./cart.html" class="hover:text-blue-600 font-medium dark:text-gray-200 dark:hover:text-blue-400">Cart</a>
+                <a href="./login.html" class="bg-blue-600 text-white px-4 py-2 rounded-lg text-center hover:bg-blue-700">Login</a>
+                <button class="theme-toggle text-left text-gray-700 dark:text-gray-300 font-medium mt-2">🌙 Dark Mode</button>
+            </div>
+        </div>
+    </nav>
+    <!-- Search Section -->
+    <section class="py-6 bg-white dark:bg-gray-900 shadow-sm border-b dark:border-gray-800">
+
+        <div class="max-w-7xl mx-auto px-4">
+
+            <input type="text" id="search-input" placeholder="Search products..."
+                class="w-full p-4 border dark:border-gray-700 rounded-xl outline-none focus:ring-2 focus:ring-blue-500 dark:bg-gray-800 dark:text-white dark:placeholder-gray-400">
+
+        </div>
+
+    </section>
+
+
+    <!-- Category Filters -->
+    <section class="py-6">
+
+        <div class="max-w-7xl mx-auto px-4">
+
+            <div class="flex flex-wrap gap-4 justify-center">
+
+                <button onclick="filterProducts('All')" class="bg-blue-600 text-white px-5 py-2 rounded-lg">
+
+                    All
+
+                </button>
+
+                <button onclick="filterProducts('Electronics')" class="bg-white dark:bg-gray-800 dark:text-white shadow px-5 py-2 rounded-lg hover:bg-gray-50 dark:hover:bg-gray-700">
+
+                    Electronics
+
+                </button>
+
+                <button onclick="filterProducts('Books')" class="bg-white dark:bg-gray-800 dark:text-white shadow px-5 py-2 rounded-lg hover:bg-gray-50 dark:hover:bg-gray-700">
+
+                    Books
+
+                </button>
+
+                <button onclick="filterProducts('Fashion')" class="bg-white dark:bg-gray-800 dark:text-white shadow px-5 py-2 rounded-lg hover:bg-gray-50 dark:hover:bg-gray-700">
+
+                    Fashion
+
+                </button>
+
+                <button onclick="filterProducts('Accessories')" class="bg-white dark:bg-gray-800 dark:text-white shadow px-5 py-2 rounded-lg hover:bg-gray-50 dark:hover:bg-gray-700">
+
+                    Accessories
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Hero Section -->
+    <section class="relative bg-blue-600 dark:bg-blue-900 text-white py-24 overflow-hidden">
+        
+        <!-- Decorative Background Circle -->
+        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 bg-blue-500 rounded-full opacity-20 blur-3xl"></div>
+        <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-72 h-72 bg-blue-700 rounded-full opacity-30 blur-2xl"></div>
+
+        <div class="max-w-7xl mx-auto px-4 text-center relative z-10">
+
+            <h2 class="text-5xl md:text-7xl font-extrabold mb-6 tracking-tight leading-tight">
+                Welcome to <span class="text-blue-200">மின்னங்காடி</span>
+            </h2>
+
+            <p class="text-xl md:text-2xl mb-10 text-blue-100 max-w-2xl mx-auto">
+                Discover the latest in technology, fashion, and more. Your premium digital shopping destination.
+            </p>
+
+            <button onclick="document.getElementById('products-container').scrollIntoView({ behavior: 'smooth', block: 'center' })" 
+                class="bg-white text-blue-600 px-10 py-4 rounded-full font-bold text-lg hover:bg-gray-100 transition-all hover:scale-105 shadow-xl">
+                Shop Now 🚀
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Categories -->
+    <section class="py-12">
+
+        <div class="max-w-7xl mx-auto px-4">
+
+            <h2 class="text-3xl font-bold mb-8 text-center">
+                Categories
+            </h2>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+
+                <!-- Electronics -->
+                <div onclick="filterProducts('Electronics')" class="bg-white dark:bg-gray-900 rounded-xl shadow-md p-6 text-center hover:shadow-xl transition border dark:border-gray-800 cursor-pointer group">
+
+                    <div class="text-5xl mb-4 group-hover:scale-110 transition-transform">📱</div>
+
+                    <h3 class="text-xl font-semibold dark:text-white">
+                        Electronics
+                    </h3>
+
+                </div>
+
+                <!-- Books -->
+                <div onclick="filterProducts('Books')" class="bg-white dark:bg-gray-900 rounded-xl shadow-md p-6 text-center hover:shadow-xl transition border dark:border-gray-800 cursor-pointer group">
+
+                    <div class="text-5xl mb-4 group-hover:scale-110 transition-transform">📚</div>
+
+                    <h3 class="text-xl font-semibold dark:text-white">
+                        Books
+                    </h3>
+
+                </div>
+
+                <!-- Fashion -->
+                <div onclick="filterProducts('Fashion')" class="bg-white dark:bg-gray-900 rounded-xl shadow-md p-6 text-center hover:shadow-xl transition border dark:border-gray-800 cursor-pointer group">
+
+                    <div class="text-5xl mb-4 group-hover:scale-110 transition-transform">👕</div>
+
+                    <h3 class="text-xl font-semibold dark:text-white">
+                        Fashion
+                    </h3>
+
+                </div>
+
+                <!-- Accessories -->
+                <div onclick="filterProducts('Accessories')" class="bg-white dark:bg-gray-900 rounded-xl shadow-md p-6 text-center hover:shadow-xl transition border dark:border-gray-800 cursor-pointer group">
+
+                    <div class="text-5xl mb-4 group-hover:scale-110 transition-transform">🎧</div>
+
+                    <h3 class="text-xl font-semibold dark:text-white">
+                        Accessories
+                    </h3>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Featured Products -->
+    <section id="featured-products" class="py-16">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-12 text-center dark:text-white">Featured Products</h2>
+            <!-- Dynamic Products Container -->
+            <div id="products-container" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+                <!-- Products load here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-20 bg-gray-50 dark:bg-gray-950">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-12 text-center dark:text-white">What Our Customers Say</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white dark:bg-gray-900 p-8 rounded-2xl shadow-lg border dark:border-gray-800 italic transition-transform hover:-translate-y-2">
+                    <p class="mb-4 text-gray-600 dark:text-gray-300">"The fastest delivery I've ever experienced. The iPhone 15 Pro arrived in perfect condition. Highly recommended!"</p>
+                    <h4 class="font-bold text-blue-600 dark:text-blue-400">- Irfhan A.</h4>
+                </div>
+                <div class="bg-white dark:bg-gray-900 p-8 rounded-2xl shadow-lg border dark:border-gray-800 italic transition-transform hover:-translate-y-2">
+                    <p class="mb-4 text-gray-600 dark:text-gray-300">"Excellent collection of books and tech. The dark mode is so easy on the eyes. A truly premium experience."</p>
+                    <h4 class="font-bold text-blue-600 dark:text-blue-400">- Abdul M.</h4>
+                </div>
+                <div class="bg-white dark:bg-gray-900 p-8 rounded-2xl shadow-lg border dark:border-gray-800 italic transition-transform hover:-translate-y-2">
+                    <p class="mb-4 text-gray-600 dark:text-gray-300">"Customer support is top-notch. I had a query about a product and it was resolved in minutes. 5 stars!"</p>
+                    <h4 class="font-bold text-blue-600 dark:text-blue-400">- Sara K.</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="py-16 bg-blue-600 dark:bg-blue-800 text-white text-center">
+        <div class="max-w-4xl mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-4">Join Our Newsletter</h2>
+            <p class="text-blue-100 mb-8">Get exclusive deals and updates delivered straight to your inbox.</p>
+            <div class="flex flex-col sm:flex-row gap-4 max-w-lg mx-auto">
+                <input type="email" placeholder="Enter your email" class="flex-1 p-4 rounded-xl text-gray-900 outline-none focus:ring-4 focus:ring-blue-300">
+                <button class="bg-gray-900 text-white px-8 py-4 rounded-xl font-bold hover:bg-black transition-all hover:shadow-lg">Subscribe</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-6 mt-10">
+
+        <div class="max-w-7xl mx-auto px-4 text-center">
+
+            <h2 class="text-2xl font-bold mb-2">
+                🛒 மின்னங்காடி
+            </h2>
+
+            <p class="text-gray-400">
+                © 2026 Minnangadi. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="./js/app.js"></script>
+    <script src="./js/products.js"></script>
+
+</body>
+
+</html>
